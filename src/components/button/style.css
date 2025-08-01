@@ -1,0 +1,33 @@
+.submit-btn {
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 8px 0;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #1565c0;
+}
+
+input[type="text"],
+input[type="email"] {
+  padding: 8px 12px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+  font-size: 1rem;
+  margin: 6px 0 12px 0;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+  border-color: #1976d2;
+  outline: none;
+}
